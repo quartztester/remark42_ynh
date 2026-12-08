@@ -6,3 +6,6 @@ test_format = 1.0
     # Remark42's frontend hardcodes /api/v1 paths: sub-path installs are
     # refused by the install script itself.
     exclude = ["install.subdir"]
+
+    [default.test_upgrade_from.fe709eb]
+    name = "1.17.1~ynh1"

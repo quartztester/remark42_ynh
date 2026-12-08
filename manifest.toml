@@ -100,6 +100,7 @@ ram.runtime = "100M"
     in_subdir = false
 
     autoupdate.strategy = "latest_github_release"
+    autoupdate.upstream = "https://github.com/umputun/remark42"
 
     [resources.sources.main.autoupdate.asset]
     amd64 = "^remark42\\.linux-amd64\\.tar\\.gz$"
